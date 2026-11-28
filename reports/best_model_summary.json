@@ -1,0 +1,6 @@
+{
+  "best_overall_model": "XGBoost",
+  "best_overall_test_f1": 0.9976940814757879,
+  "best_tree_model": "XGBoost",
+  "best_tree_test_f1": 0.9976940814757879
+}
